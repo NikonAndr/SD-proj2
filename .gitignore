@@ -2,5 +2,7 @@ program
 *.exe
 *.out
 build/
+results/
+Makefile
 
 .DS_Store
